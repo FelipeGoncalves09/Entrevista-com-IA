@@ -10,9 +10,7 @@ resultados = []
 
 Instrução = """Você é um assistente que extrai dados de currículos.
 
-
 Tarefa: leia o currículo que vem depois de "CURRÍCULO:" e extraia os dados abaixo.
-
 Responda SOMENTE com um JSON válido, sem texto antes ou depois e sem usar blocos de código. O JSON deve ter exatamente estas chaves:
 
 nome_completo: texto
@@ -73,7 +71,6 @@ MARIA EDUARDA OLIVEIRA SANTOS
     Conhecimentos: Controle de estoque, organização de almoxarifado, Excel básico, emissão de notas fiscais e atendimento ao cliente.
     Experiência: Projetos acadêmicos de simulação de rotas de entrega e organização de estoque.
     Habilidades: Organização, pontualidade, trabalho em equipe e atenção a detalhes."""
-
 ]
 
 
