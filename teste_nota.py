@@ -1,0 +1,1 @@
+pergunta_teste = [{'pergunta': 'Considerando que você possui experiência em projetos pessoais de automação, como você aplicaria seus conhecimentos em Python para otimizar processos internos em nossa empresa?', 'topico': 'Python'}]
