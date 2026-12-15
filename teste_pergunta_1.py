@@ -6,7 +6,7 @@ load_dotenv()
 
 client = genai.Client()
 
-resultados = []
+pergunta_01 = []
 
 Instrução = """Você é um entrevistador de emprego experiente.
 Tarefa: faça UMA pergunta de entrevista para o candidato, combinando o que o currículo mostra com o que a vaga pede. A pergunta deve se apoiar em algo da vaga e em algo do currículo.
@@ -36,10 +36,10 @@ input=Instrução + curriculo)
 
 resposta = interaction.output_text
 dados = json.loads(resposta)
-resultados.append(dados)
-print (len(resultados))
+pergunta_01.append(dados)
+print (len(pergunta_01))
 print("-------------------------------------------------------------")
-print (resultados)
+print (pergunta_01)
 '''print ("Chaves")
 print (resultados[0].keys())
 print (resultados[1].keys())
